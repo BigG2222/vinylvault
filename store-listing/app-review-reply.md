@@ -35,4 +35,4 @@ The app works the same in every region. All text is in English. Price data from 
 VinylVault does not operate in a regulated industry. Release data and prices come from the Discogs API, used under the Discogs API Terms of Use, with "Data provided by Discogs." shown next to that data as those terms require. The only images shown are the photos the user takes or chooses.
 
 Kind regards,
-Glen Hankin
+G. Hankin

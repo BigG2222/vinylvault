@@ -34,6 +34,6 @@ Every result links back to the release on Discogs, so the app sends collectors t
 Thank you for your time.
 
 Kind regards,
-Glen Hankin
+G. Hankin
 Labelsight
 lanansipsip@gmail.com
